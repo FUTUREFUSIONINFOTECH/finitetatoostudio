@@ -193,28 +193,30 @@ export const PhoneAuthPanel: React.FC<PhoneAuthPanelProps> = ({
       </div>
 
       {/* Mode Switcher */}
-      <div className="grid grid-cols-3 gap-1 bg-[var(--ink-surface-muted)] p-1 rounded-lg border border-[var(--ink-border)]">
-        {(
-          [
-            ['signin', 'Sign In'],
-            ['signup', 'Sign Up'],
-            ['forgot', 'Forgot Password'],
-          ] as [AuthMode, string][]
-        ).map(([key, label]) => (
-          <button
-            key={key}
-            type="button"
-            onClick={() => switchMode(key)}
-            className={`py-2 px-2 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer ${
-              mode === key
-                ? 'bg-[var(--ink-primary)] text-white'
-                : 'text-[#57534E] hover:text-[#111111]'
-            }`}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
+     
+<div className="grid grid-cols-[1fr_1fr_1.2fr] gap-1 bg-[var(--ink-surface-muted)] p-1 rounded-lg border border-[var(--ink-border)] w-full min-w-0">
+  {(
+    [
+      ['signin', 'Sign In'],
+      ['signup', 'Sign Up'],
+      ['forgot', 'Forgot Password'],
+    ] as [AuthMode, string][]
+  ).map(([key, label]) => (
+    <button
+      key={key}
+      type="button"
+      onClick={() => switchMode(key)}
+      className={`min-w-0 w-full py-2 px-1 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer text-center ${
+        mode === key
+          ? 'bg-[var(--ink-primary)] text-white'
+          : 'text-[#57534E] hover:text-[#111111]'
+      }`}
+    >
+      {label}
+    </button>
+  ))}
+</div>
+
 
       {/* Feedback Alerts */}
       {errorMsg && (
