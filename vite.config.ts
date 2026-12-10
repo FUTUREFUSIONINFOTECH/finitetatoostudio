@@ -3,14 +3,11 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
 import { defineConfig } from 'vite';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
 
 export default defineConfig(() => {
   return {
+    // GitHub Pages repository path
     base: '/finitetatoostudio/',
 
     plugins: [
@@ -18,15 +15,17 @@ export default defineConfig(() => {
       tailwindcss(),
 
       // Copies src/assets into dist/
+      // Keep this plugin for unbundled asset URLs.
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
-
         closeBundle(error?: Error): void {
-          if (error) return;
+          if (error) {
+            return;
+          }
 
-          const distDir = path.resolve(__dirname, 'dist');
-          const srcAssets = path.resolve(__dirname, 'src/assets');
+          const distDir = path.resolve(import.meta.dirname, 'dist');
+          const srcAssets = path.resolve(import.meta.dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
 
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
@@ -41,7 +40,7 @@ export default defineConfig(() => {
 
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': path.resolve(import.meta.dirname, '.'),
       },
     },
 

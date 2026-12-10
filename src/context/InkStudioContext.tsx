@@ -224,6 +224,12 @@ interface InkStudioContextValue {
   updatePricing: (pricing: PricingSettings) => void;
   addDiscount: (discount: Omit<DiscountRule, 'id'>) => void;
   toggleDiscountActive: (discountId: string) => void;
+  saveArtist: (
+    artist: Omit<Artist, 'id' | 'blockedSlotsByDate'> & {
+      id?: string;
+      blockedSlotsByDate?: Record<string, string[]>;
+    }
+  ) => Artist;
   toggleArtistActive: (artistId: string) => void;
   toggleArtistSlotBlock: (artistId: string, date: string, slot: string) => void;
   markNotificationRead: (notificationId: string) => void;
@@ -954,6 +960,48 @@ export const InkStudioProvider: React.FC<{ children: React.ReactNode }> = ({ chi
     }));
   };
 
+  const saveArtist = (
+    artist: Omit<Artist, 'id' | 'blockedSlotsByDate'> & {
+      id?: string;
+      blockedSlotsByDate?: Record<string, string[]>;
+    }
+  ): Artist => {
+    if (artist.id) {
+      let updatedArtist: Artist | null = null;
+      setState((prev) => ({
+        ...prev,
+        artists: prev.artists.map((a) => {
+          if (a.id !== artist.id) return a;
+          updatedArtist = {
+            ...a,
+            ...artist,
+            id: a.id,
+            blockedSlotsByDate: artist.blockedSlotsByDate ?? a.blockedSlotsByDate,
+          };
+          return updatedArtist;
+        }),
+      }));
+      return (
+        updatedArtist ?? {
+          ...artist,
+          id: artist.id,
+          blockedSlotsByDate: artist.blockedSlotsByDate ?? {},
+        }
+      );
+    }
+
+    const created: Artist = {
+      ...artist,
+      id: `art_${Date.now()}`,
+      blockedSlotsByDate: artist.blockedSlotsByDate ?? {},
+    };
+    setState((prev) => ({
+      ...prev,
+      artists: [created, ...prev.artists],
+    }));
+    return created;
+  };
+
   const toggleArtistActive = (artistId: string) => {
     setState((prev) => ({
       ...prev,
@@ -1059,6 +1107,7 @@ export const InkStudioProvider: React.FC<{ children: React.ReactNode }> = ({ chi
         updatePricing,
         addDiscount,
         toggleDiscountActive,
+        saveArtist,
         toggleArtistActive,
         toggleArtistSlotBlock,
         markNotificationRead,

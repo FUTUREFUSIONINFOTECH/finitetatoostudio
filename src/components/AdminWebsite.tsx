@@ -29,6 +29,7 @@ import {
   ALL_BODY_PLACEMENTS,
   Appointment,
   AppointmentStatus,
+  Artist,
   ArtworkKey,
   BODY_PLACEMENT_GROUPS,
   BodyPlacement,
@@ -133,6 +134,7 @@ export const AdminWebsite: React.FC = () => {
     updatePricing,
     addDiscount,
     toggleDiscountActive,
+    saveArtist,
     toggleArtistActive,
     toggleArtistSlotBlock,
   } = useInkStudio();
@@ -192,8 +194,21 @@ export const AdminWebsite: React.FC = () => {
   const [newPromoType, setNewPromoType] = useState<'percent' | 'flat'>('percent');
   const [newPromoValue, setNewPromoValue] = useState(10);
 
-  // Artist schedule management date
+  // Artist schedule management & onboarding modal state
   const [scheduleDate, setScheduleDate] = useState('2026-12-10');
+  const [artistModalOpen, setArtistModalOpen] = useState(false);
+  const [editingArtistId, setEditingArtistId] = useState<string | undefined>(undefined);
+  const [aName, setAName] = useState('');
+  const [aRoleTitle, setARoleTitle] = useState('');
+  const [aExperience, setAExperience] = useState('');
+  const [aWorkingHours, setAWorkingHours] = useState('Tue–Sun · 11:00 AM – 8:00 PM');
+  const [aSpecialties, setASpecialties] = useState<CategoryName[]>(['Minimal', 'Fine-Line' as never].filter((c): c is CategoryName =>
+    ['Minimal', 'Floral', 'Geometric', 'Traditional', 'Realistic'].includes(c)
+  ));
+  const [aSlots, setASlots] = useState<string[]>(['11:00 AM', '01:00 PM', '03:30 PM', '05:30 PM']);
+  const [aCustomSlot, setACustomSlot] = useState('');
+  const [aBio, setABio] = useState('');
+  const [aError, setAError] = useState<string | null>(null);
 
   // Record Payment modal
   const [paymentModalOpen, setPaymentModalOpen] = useState(false);
@@ -402,6 +417,111 @@ export const AdminWebsite: React.FC = () => {
     if (!editingDesignId) {
       navigateModule('catalogue');
     }
+  };
+
+  const ARTIST_SPECIALTY_OPTIONS: CategoryName[] = [
+    'Minimal',
+    'Floral',
+    'Geometric',
+    'Traditional',
+    'Realistic',
+  ];
+
+  const DEFAULT_SLOT_PRESETS = [
+    '10:30 AM',
+    '11:00 AM',
+    '12:00 PM',
+    '12:30 PM',
+    '01:00 PM',
+    '02:30 PM',
+    '03:00 PM',
+    '03:30 PM',
+    '05:00 PM',
+    '05:30 PM',
+    '07:00 PM',
+    '07:30 PM',
+  ];
+
+  const openArtistModal = (artist?: Artist) => {
+    setAError(null);
+    setACustomSlot('');
+    if (artist) {
+      setEditingArtistId(artist.id);
+      setAName(artist.name);
+      setARoleTitle(artist.roleTitle);
+      setAExperience(String(artist.experienceYears));
+      setAWorkingHours(artist.workingHours);
+      setASpecialties(artist.specialties.length > 0 ? artist.specialties : ['Minimal']);
+      setASlots(
+        artist.defaultSlots.length > 0
+          ? artist.defaultSlots
+          : ['11:00 AM', '01:00 PM', '03:30 PM', '05:30 PM']
+      );
+      setABio(artist.bio);
+    } else {
+      setEditingArtistId(undefined);
+      setAName('');
+      setARoleTitle('');
+      setAExperience('');
+      setAWorkingHours('Tue–Sun · 11:00 AM – 8:00 PM');
+      setASpecialties(['Minimal', 'Floral']);
+      setASlots(['11:00 AM', '01:00 PM', '03:30 PM', '05:30 PM']);
+      setABio('');
+    }
+    setArtistModalOpen(true);
+  };
+
+  const toggleArtistSpecialty = (cat: CategoryName) => {
+    setASpecialties((prev) =>
+      prev.includes(cat) ? prev.filter((item) => item !== cat) : [...prev, cat]
+    );
+  };
+
+  const toggleArtistDefaultSlot = (slot: string) => {
+    setASlots((prev) =>
+      prev.includes(slot) ? prev.filter((item) => item !== slot) : [...prev, slot]
+    );
+  };
+
+  const handleAddCustomSlot = () => {
+    const trimmed = aCustomSlot.trim().toUpperCase();
+    if (!trimmed) return;
+    if (!aSlots.includes(trimmed)) {
+      setASlots((prev) => [...prev, trimmed]);
+    }
+    setACustomSlot('');
+  };
+
+  const handleSaveArtist = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!aName.trim()) {
+      setAError('Please enter the artist full name.');
+      return;
+    }
+    if (!aRoleTitle.trim()) {
+      setAError('Please enter the artist role or specialization title.');
+      return;
+    }
+    if (aSpecialties.length === 0) {
+      setAError('Select at least one tattoo style specialty.');
+      return;
+    }
+    if (aSlots.length === 0) {
+      setAError('Select or add at least one daily booking time slot.');
+      return;
+    }
+    saveArtist({
+      id: editingArtistId,
+      name: aName.trim(),
+      roleTitle: aRoleTitle.trim(),
+      experienceYears: Math.max(0, parseInt(aExperience, 10) || 1),
+      workingHours: aWorkingHours.trim() || 'Tue–Sun · 11:00 AM – 8:00 PM',
+      specialties: aSpecialties,
+      defaultSlots: aSlots,
+      bio: aBio.trim() || `${aRoleTitle.trim()} at Finite Tattoo Studio.`,
+      active: true,
+    });
+    setArtistModalOpen(false);
   };
 
   const handleExportCsv = () => {
@@ -631,6 +751,16 @@ export const AdminWebsite: React.FC = () => {
               >
                 Record Payment
               </button>
+              {module === 'artists' && (
+                <button
+                  type="button"
+                  onClick={() => openArtistModal()}
+                  className="px-3.5 py-1.5 text-xs font-semibold bg-[#111111] text-white rounded-md hover:bg-[#991B1B] inline-flex items-center gap-1 whitespace-nowrap cursor-pointer"
+                >
+                  <Plus className="w-3.5 h-3.5" />
+                  <span>Add Artist</span>
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => openDesignModal()}
@@ -1432,19 +1562,31 @@ export const AdminWebsite: React.FC = () => {
             <div className="space-y-4">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white border border-[#E5E2DC] rounded-xl p-4">
                 <div>
-                  <h2 className="text-sm font-semibold">Artist Roster &amp; Slot Availability</h2>
+                  <h2 className="text-sm font-semibold">
+                    Artist Roster &amp; Slot Availability ({state.artists.length})
+                  </h2>
                   <p className="text-xs text-[#6E6A63]">
-                    Click any slot below to block or unblock booking availability for the selected date.
+                    Onboard new tattoo artists, edit specialties, or click any slot below to block/unblock availability.
                   </p>
                 </div>
-                <div className="flex items-center gap-2">
-                  <span className="text-xs text-[#6E6A63]">Manage Date:</span>
-                  <input
-                    type="date"
-                    value={scheduleDate}
-                    onChange={(e) => setScheduleDate(e.target.value)}
-                    className="px-3 py-1.5 text-xs font-mono border border-[#D6D3CD] rounded-md"
-                  />
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs text-[#6E6A63]">Manage Date:</span>
+                    <input
+                      type="date"
+                      value={scheduleDate}
+                      onChange={(e) => setScheduleDate(e.target.value)}
+                      className="px-3 py-1.5 text-xs font-mono border border-[#D6D3CD] rounded-md"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => openArtistModal()}
+                    className="px-3.5 py-1.5 text-xs font-semibold bg-[#111111] text-white rounded-md hover:bg-[#991B1B] inline-flex items-center gap-1.5 whitespace-nowrap cursor-pointer"
+                  >
+                    <Plus className="w-3.5 h-3.5" />
+                    <span>Add New Artist</span>
+                  </button>
                 </div>
               </div>
 
@@ -1464,17 +1606,26 @@ export const AdminWebsite: React.FC = () => {
                           </p>
                           <p className="text-xs text-[#44403C] mt-1">{artist.workingHours}</p>
                         </div>
-                        <button
-                          type="button"
-                          onClick={() => toggleArtistActive(artist.id)}
-                          className={`px-3 py-1 text-xs font-medium rounded border cursor-pointer ${
-                            artist.active
-                              ? 'bg-[#111111] text-white border-[#111111]'
-                              : 'bg-white text-[#6E6A63] border-[#D6D3CD]'
-                          }`}
-                        >
-                          {artist.active ? 'Active' : 'Inactive'}
-                        </button>
+                        <div className="flex items-center gap-1.5 shrink-0">
+                          <button
+                            type="button"
+                            onClick={() => openArtistModal(artist)}
+                            className="px-2.5 py-1 text-xs font-medium border border-[#D6D3CD] rounded hover:border-[#111111] cursor-pointer"
+                          >
+                            Edit
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => toggleArtistActive(artist.id)}
+                            className={`px-3 py-1 text-xs font-medium rounded border cursor-pointer ${
+                              artist.active
+                                ? 'bg-[#111111] text-white border-[#111111]'
+                                : 'bg-white text-[#6E6A63] border-[#D6D3CD]'
+                            }`}
+                          >
+                            {artist.active ? 'Active' : 'Inactive'}
+                          </button>
+                        </div>
                       </div>
 
                       <div className="text-xs text-[#57534E]">
@@ -2304,6 +2455,173 @@ export const AdminWebsite: React.FC = () => {
               className="w-full py-2.5 text-xs font-semibold bg-[#111111] text-white rounded-md cursor-pointer"
             >
               Record Payment &amp; Update Balance
+            </button>
+          </form>
+        </div>
+      )}
+      {/* Modal: Add / Edit Tattoo Artist */}
+      {artistModalOpen && (
+        <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+          <form
+            onSubmit={handleSaveArtist}
+            className="bg-white border border-[#E5E2DC] rounded-xl max-w-xl w-full p-6 space-y-4 max-h-[92vh] overflow-y-auto"
+          >
+            <div className="flex items-center justify-between">
+              <div>
+                <h3 className="text-base font-semibold">
+                  {editingArtistId ? 'Edit Tattoo Artist' : 'Onboard New Tattoo Artist'}
+                </h3>
+                <p className="text-[11px] text-[#6E6A63] mt-0.5">
+                  Newly onboarded artists immediately sync to Customer Website &amp; Mobile App booking slots.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setArtistModalOpen(false)}
+                className="p-1 text-[#6E6A63] cursor-pointer"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            {aError && (
+              <div className="p-2.5 bg-[#FEF2F2] border border-[#FECACA] rounded-md text-xs font-medium text-[#991B1B]">
+                {aError}
+              </div>
+            )}
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label className="block text-xs font-semibold mb-1">Artist Full Name</label>
+                <input
+                  type="text"
+                  required
+                  value={aName}
+                  onChange={(e) => setAName(e.target.value)}
+                  placeholder="e.g. Karthik Sundar"
+                  className="w-full px-3 py-2 text-sm border border-[#D6D3CD] rounded-md"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-semibold mb-1">Role / Title</label>
+                <input
+                  type="text"
+                  required
+                  value={aRoleTitle}
+                  onChange={(e) => setARoleTitle(e.target.value)}
+                  placeholder="e.g. Blackwork & Portrait Artist"
+                  className="w-full px-3 py-2 text-sm border border-[#D6D3CD] rounded-md"
+                />
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label className="block text-xs font-semibold mb-1">Experience (Years)</label>
+                <input
+                  type="text"
+                  inputMode="numeric"
+                  required
+                  value={aExperience}
+                  onChange={(e) => setAExperience(e.target.value.replace(/\D/g, ''))}
+                  placeholder="e.g. 5"
+                  className="w-full px-3 py-2 text-sm font-mono border border-[#D6D3CD] rounded-md"
+                />
+              </div>
+              <div>
+                <label className="block text-xs font-semibold mb-1">Working Hours</label>
+                <input
+                  type="text"
+                  value={aWorkingHours}
+                  onChange={(e) => setAWorkingHours(e.target.value)}
+                  placeholder="Tue–Sun · 11:00 AM – 8:00 PM"
+                  className="w-full px-3 py-2 text-sm border border-[#D6D3CD] rounded-md"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold mb-1.5">
+                Tattoo Specialties (Select 1 or more)
+              </label>
+              <div className="flex flex-wrap gap-2">
+                {ARTIST_SPECIALTY_OPTIONS.map((cat) => {
+                  const selected = aSpecialties.includes(cat);
+                  return (
+                    <button
+                      key={cat}
+                      type="button"
+                      onClick={() => toggleArtistSpecialty(cat)}
+                      className={`px-3 py-1.5 text-xs font-semibold rounded-md border cursor-pointer ${
+                        selected
+                          ? 'bg-[#111111] text-white border-[#111111]'
+                          : 'bg-[#FAF9F7] text-[#57534E] border-[#D6D3CD] hover:border-[#111111]'
+                      }`}
+                    >
+                      {cat}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold mb-1.5">
+                Daily Booking Time Slots ({aSlots.length} selected)
+              </label>
+              <div className="flex flex-wrap gap-1.5">
+                {Array.from(new Set([...DEFAULT_SLOT_PRESETS, ...aSlots])).map((slot) => {
+                  const activeSlot = aSlots.includes(slot);
+                  return (
+                    <button
+                      key={slot}
+                      type="button"
+                      onClick={() => toggleArtistDefaultSlot(slot)}
+                      className={`px-2.5 py-1 text-xs font-mono rounded border cursor-pointer ${
+                        activeSlot
+                          ? 'bg-[#991B1B] text-white border-[#991B1B]'
+                          : 'bg-white text-[#57534E] border-[#D6D3CD] hover:border-[#111111]'
+                      }`}
+                    >
+                      {slot}
+                    </button>
+                  );
+                })}
+              </div>
+              <div className="mt-2 flex items-center gap-2">
+                <input
+                  type="text"
+                  value={aCustomSlot}
+                  onChange={(e) => setACustomSlot(e.target.value)}
+                  placeholder="Custom slot (e.g. 04:15 PM)"
+                  className="flex-1 px-3 py-1.5 text-xs font-mono border border-[#D6D3CD] rounded-md"
+                />
+                <button
+                  type="button"
+                  onClick={handleAddCustomSlot}
+                  className="px-3 py-1.5 text-xs font-semibold border border-[#D6D3CD] rounded-md hover:border-[#111111] cursor-pointer"
+                >
+                  + Add Slot
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold mb-1">Artist Bio</label>
+              <textarea
+                rows={2}
+                value={aBio}
+                onChange={(e) => setABio(e.target.value)}
+                placeholder="Brief background, ink style strengths, and studio focus..."
+                className="w-full px-3 py-2 text-sm border border-[#D6D3CD] rounded-md"
+              />
+            </div>
+
+            <button
+              type="submit"
+              className="w-full py-2.5 text-xs font-semibold bg-[#111111] text-white rounded-md hover:bg-[#991B1B] cursor-pointer"
+            >
+              {editingArtistId ? 'Save Artist Profile' : 'Onboard Artist to Studio Roster'}
             </button>
           </form>
         </div>
