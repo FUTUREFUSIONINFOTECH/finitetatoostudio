@@ -1,0 +1,1121 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R] /Count 11 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 3220 >>
+stream
+0.120 0.110 0.290 rg 0.00 822.00 595.00 20.00 re f
+0.860 0.150 0.470 rg 0.00 816.00 595.00 6.00 re f
+0.120 0.110 0.290 rg 0.00 0.00 595.00 14.00 re f
+BT /F2 11.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 206.88 745.00 Tm (FINAL YEAR PROJECT REPORT) Tj ET
+1.00 w 0.820 0.800 0.860 RG 195.00 736.00 m 400.00 736.00 l S
+BT /F2 34.0 Tf 0.120 0.110 0.290 rg 1 0 0 1 201.96 665.00 Tm (INKSTUDIO) Tj ET
+BT /F2 14.0 Tf 0.200 0.200 0.250 rg 1 0 0 1 117.39 632.00 Tm (MULTI-PLATFORM TATTOO STUDIO MANAGEMENT) Tj ET
+BT /F2 14.0 Tf 0.200 0.200 0.250 rg 1 0 0 1 215.39 611.00 Tm (AND BOOKING SYSTEM) Tj ET
+0.970 0.960 0.990 rg 70.00 525.00 455.00 60.00 re f
+1.00 w 0.310 0.270 0.900 RG 70.00 525.00 455.00 60.00 re S
+BT /F2 9.5 Tf 0.310 0.270 0.900 rg 1 0 0 1 189.63 562.00 Tm (INTEGRATED FOUR-PLATFORM ECOSYSTEM) Tj ET
+BT /F1 9.2 Tf 0.150 0.150 0.180 rg 1 0 0 1 97.12 543.00 Tm (Customer Website   |   Customer Mobile App   |   Super Admin Website   |   Super Admin Mobile App) Tj ET
+1.000 1.000 1.000 rg 78.00 260.00 439.00 222.00 re f
+0.90 w 0.800 0.780 0.850 RG 78.00 260.00 439.00 222.00 re S
+0.120 0.110 0.290 rg 78.00 450.00 439.00 32.00 re f
+BT /F2 10.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 205.75 462.00 Tm (PROJECT SPECIFICATION SUMMARY) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 425.00 Tm (Project Title:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 425.00 Tm (InkStudio - Tattoo Studio Management & Booking System) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 405.00 Tm (Project Type:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 405.00 Tm (Final Year Capstone Project \(Web & Mobile Application Suite\)) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 385.00 Tm (Core Platforms:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 385.00 Tm (Customer Web, Customer Android App, Admin Web, Admin Android App) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 365.00 Tm (Frontend Stack:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 365.00 Tm (React 19, TypeScript, Tailwind CSS v4, Vite 8, Lucide Icons) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 345.00 Tm (Target Backend:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 345.00 Tm (Node.js, Express.js, MongoDB, JWT Auth, Razorpay, FCM) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 325.00 Tm (Key Modules:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 325.00 Tm (Phone OTP Auth, Placement Preview, GST Quotes, Enquiry CRM, Themes) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 305.00 Tm (Document Version:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 305.00 Tm (Version 2.0 - Complete Technical & Academic Documentation) Tj ET
+BT /F2 9.1 Tf 0.180 0.160 0.350 rg 1 0 0 1 94.00 285.00 Tm (Submission Date:) Tj ET
+BT /F1 9.1 Tf 0.150 0.150 0.180 rg 1 0 0 1 202.00 285.00 Tm (December 2026) Tj ET
+BT /F1 10.0 Tf 0.300 0.300 0.340 rg 1 0 0 1 118.30 165.00 Tm (Submitted in partial fulfillment of the requirements for the award of degree in) Tj ET
+BT /F2 11.0 Tf 0.120 0.110 0.290 rg 1 0 0 1 153.90 146.00 Tm (COMPUTER SCIENCE & INFORMATION TECHNOLOGY) Tj ET
+BT /F2 10.0 Tf 0.450 0.430 0.480 rg 1 0 0 1 226.85 90.00 Tm (ACADEMIC YEAR 2026 - 2027) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 7702 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 2 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 0) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (Table of Contents & Abstract) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (Table of Contents) Tj ET
+0.120 0.110 0.290 rg 54.00 694.60 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 694.60 487.00 21.40 re S
+BT /F2 8.6 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 704.00 Tm (Chapter) Tj ET
+BT /F2 8.6 Tf 1.000 1.000 1.000 rg 1 0 0 1 144.00 704.00 Tm (Topic) Tj ET
+BT /F2 8.6 Tf 1.000 1.000 1.000 rg 1 0 0 1 476.00 704.00 Tm (Reference) Tj ET
+1.000 1.000 1.000 rg 54.00 674.20 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 674.20 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 683.10 Tm (Chapter 1) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 674.20 m 139.00 694.60 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 683.10 Tm (Introduction, Problem Statement, Objectives & Scope) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 674.20 m 471.00 694.60 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 683.10 Tm (Page 3) Tj ET
+0.985 0.982 0.995 rg 54.00 653.80 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 653.80 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 662.70 Tm (Chapter 2) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 653.80 m 139.00 674.20 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 662.70 Tm (System Architecture & Technology Stack) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 653.80 m 471.00 674.20 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 662.70 Tm (Page 4) Tj ET
+1.000 1.000 1.000 rg 54.00 633.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 633.40 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 642.30 Tm (Chapter 3) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 633.40 m 139.00 653.80 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 642.30 Tm (Customer Platforms \(Customer Website & Customer Mobile App\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 633.40 m 471.00 653.80 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 642.30 Tm (Page 5) Tj ET
+0.985 0.982 0.995 rg 54.00 613.00 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 613.00 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 621.90 Tm (Chapter 4) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 613.00 m 139.00 633.40 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 621.90 Tm (Administration Platforms \(Admin Website & Admin Mobile App\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 613.00 m 471.00 633.40 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 621.90 Tm (Page 6) Tj ET
+1.000 1.000 1.000 rg 54.00 592.60 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 592.60 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 601.50 Tm (Chapter 5) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 592.60 m 139.00 613.00 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 601.50 Tm (Key Technical Engines: Auth, Placement Preview, Pricing & Themes) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 592.60 m 471.00 613.00 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 601.50 Tm (Page 7) Tj ET
+0.985 0.982 0.995 rg 54.00 572.20 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 572.20 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 581.10 Tm (Chapter 6) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 572.20 m 139.00 592.60 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 581.10 Tm (Database Schema Design & Status Lifecycles) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 572.20 m 471.00 592.60 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 581.10 Tm (Page 9 ) Tj ET
+1.000 1.000 1.000 rg 54.00 551.80 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 551.80 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 560.70 Tm (Chapter 7) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 551.80 m 139.00 572.20 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 560.70 Tm (Security, Privacy & Deployment Architecture) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 551.80 m 471.00 572.20 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 560.70 Tm (Page 10) Tj ET
+0.985 0.982 0.995 rg 54.00 531.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 531.40 487.00 20.40 re S
+BT /F2 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 540.30 Tm (Chapter 8) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 531.40 m 139.00 551.80 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 540.30 Tm (System Testing, Acceptance Criteria, Future Scope & Conclusion) Tj ET
+0.40 w 0.850 0.830 0.880 RG 471.00 531.40 m 471.00 551.80 l S
+BT /F1 8.6 Tf 0.120 0.120 0.150 rg 1 0 0 1 476.00 540.30 Tm (Page 11) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 511.40 Tm (Abstract) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 495.40 Tm (InkStudio is a comprehensive multi-platform Tattoo Studio Management and Booking System engineered to) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 481.60 Tm (digitize end-to-end customer discovery, anatomical tattoo placement visualization, real-time quote calculation,) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 467.80 Tm (appointment scheduling, consultation enquiry tracking, and studio financial accounting.) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 450.00 Tm (Conventional tattoo studios often rely on disconnected social media direct messages, verbal price estimates,) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 436.20 Tm (and paper appointment registers. This creates scheduling overlaps, inconsistent GST billing, untracked) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 422.40 Tm (consultation enquiries, and poor visibility into advance versus counter payments. InkStudio eliminates these) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 408.60 Tm (bottlenecks by providing a synchronized four-platform digital ecosystem: a multi-page Customer Website, a) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 394.80 Tm (mobile-first Customer Mobile App, a full-featured Super Admin Website console, and a portable Super Admin) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 381.00 Tm (Mobile App for studio staff and artists.) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 363.20 Tm (The implemented application incorporates phone-number authentication with 6-digit OTP password reset, a) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 349.40 Tm (24-design multi-category flash gallery, a zoomable Body Placement Preview engine with Men and Women studio) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 335.60 Tm (models \(plus consent-gated custom body photo upload\), multi-tattoo combo layering, real-time GST and) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 321.80 Tm (promotional discount computation, dual payment selection \(Advance via Razorpay and Pay Full at Studio\), and a) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 308.00 Tm (six-palette Multi-Color Theme Engine synced live across all four interfaces.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 6903 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 3 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 1) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (Introduction) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (1.1 Background & Overview) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 716.00 Tm (Modern custom tattoo studios handle high-touch creative consultations alongside strict hygiene compliance,) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 702.20 Tm (artist calendar coordination, and multi-channel fee collection. Customers want to explore curated designs,) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 688.40 Tm (verify how a piece looks on their forearm, wrist, chest, shoulder, back, or leg at a realistic scale, obtain) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 674.60 Tm (transparent pricing before committing, and reserve a confirmed artist slot conveniently from desktop or) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 660.80 Tm (mobile.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 639.00 Tm (1.2 Problem Statement \(Existing System Limitations\)) Tj ET
+0.310 0.270 0.900 rg 58.00 625.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 623.00 Tm (No Pre-Visit Placement Visualization:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 246.89 623.00 Tm ( Customers cannot preview tattoo scale, angle, or Color vs. Black &) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 609.40 Tm (Grey rendering on an anatomical model before arriving at the studio.) Tj ET
+0.310 0.270 0.900 rg 58.00 595.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 592.80 Tm (Opaque & Manual Quote Estimation:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 235.02 592.80 Tm ( Combining design prices, size surcharges, anatomical placement fees,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 579.20 Tm (discount codes, and 18% GST manually frequently produces quoting discrepancies.) Tj ET
+0.310 0.270 0.900 rg 58.00 564.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 562.60 Tm (Unstructured Consultation Enquiries:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 245.37 562.60 Tm ( Prospective clients who are undecided about custom ideas reach out via) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 549.00 Tm (informal chat and often drop off without follow-up notes or conversion tracking.) Tj ET
+0.310 0.270 0.900 rg 58.00 534.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 532.40 Tm (Artist Double-Booking Risks:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 206.80 532.40 Tm ( Without date-specific slot blocking and artist specialty routing, overlapping) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 518.80 Tm (bookings disrupt studio turnaround times.) Tj ET
+0.310 0.270 0.900 rg 58.00 504.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 502.20 Tm (Fragmented Payment Reconciliation:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 240.05 502.20 Tm ( Tracking online advance deposits alongside remaining balances settled) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 488.60 Tm (via Cash, Card/POS, or UPI at the studio desk is error-prone in manual ledgers.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 468.00 Tm (1.3 Proposed System & Core Objectives) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 452.00 Tm (InkStudio introduces a unified software platform connecting customers and studio administrators in real time:) Tj ET
+0.310 0.270 0.900 rg 58.00 436.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 434.20 Tm (Consistent Web & Mobile Discovery:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 235.49 434.20 Tm ( Deliver full design browsing, filtering, and booking workflows across) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 420.60 Tm (both desktop websites and Android mobile screens.) Tj ET
+0.310 0.270 0.900 rg 58.00 406.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 404.00 Tm (Interactive Body Placement Preview:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 243.00 404.00 Tm ( Allow users to switch between Men and Women studio models, zoom) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 390.40 Tm (from 1.0x to 2.6x, drag stencils on skin, tune size/rotation, and test combo tattoos.) Tj ET
+0.310 0.270 0.900 rg 58.00 376.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 373.80 Tm (Transparent Dynamic Pricing:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 210.13 373.80 Tm ( Compute itemized quotes with live tax \(GST 18%\), promo code validation, and) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 360.20 Tm (recommended online advance calculation.) Tj ET
+0.310 0.270 0.900 rg 58.00 345.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 343.60 Tm (End-to-End Enquiry CRM:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 190.37 343.60 Tm ( Capture non-booking consultation requests and allow studio staff to record) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 330.00 Tm (follow-ups and convert interested leads directly into appointments.) Tj ET
+0.310 0.270 0.900 rg 58.00 315.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 313.40 Tm (Centralized Admin Operations:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 213.07 313.40 Tm ( Provide studio managers and artists with KPI dashboards, catalogue editors,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 299.80 Tm (pricing rule controls, slot blockers, payment ledgers, and revenue reports.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 279.20 Tm (1.4 Scope of the Project) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 263.20 Tm (The project covers complete customer and administrative workflows within a single synchronized demo) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 249.40 Tm (workspace backed by browser persistence, alongside a production-ready REST API and database blueprint) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 235.60 Tm (\(Node.js, Express.js, MongoDB, JWT, Razorpay, and Firebase Cloud Messaging\) for live studio deployment.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 11801 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 4 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 2) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (System Architecture & Technology Stack) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (2.1 Four-Platform Ecosystem) Tj ET
+0.120 0.110 0.290 rg 54.00 694.60 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 694.60 487.00 21.40 re S
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 704.00 Tm (Platform) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 169.00 704.00 Tm (Primary Users) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 264.00 704.00 Tm (Role & Key Capabilities) Tj ET
+1.000 1.000 1.000 rg 54.00 651.40 487.00 43.20 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 651.40 487.00 43.20 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 683.10 Tm (Customer Website) Tj ET
+0.40 w 0.850 0.830 0.880 RG 164.00 651.40 m 164.00 694.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 169.00 683.10 Tm (Customers) Tj ET
+0.40 w 0.850 0.830 0.880 RG 259.00 651.40 m 259.00 694.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 683.10 Tm (Multi-page web portal \(Home, Designs, Placement Preview, Book) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 671.70 Tm (Session, Consultation, My Account\) rendered in a desktop monitor) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 660.30 Tm (frame.) Tj ET
+0.985 0.982 0.995 rg 54.00 619.60 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 619.60 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 639.90 Tm (Customer Mobile App) Tj ET
+0.40 w 0.850 0.830 0.880 RG 164.00 619.60 m 164.00 651.40 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 169.00 639.90 Tm (Customers) Tj ET
+0.40 w 0.850 0.830 0.880 RG 259.00 619.60 m 259.00 651.40 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 639.90 Tm (Thumb-zone Android UI with 4 bottom tabs \(Explore, Preview, Bookings,) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 628.50 Tm (Alerts\), bottom-sheet booking & instant Razorpay/Studio selector.) Tj ET
+1.000 1.000 1.000 rg 54.00 587.80 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 587.80 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 608.10 Tm (Super Admin Website) Tj ET
+0.40 w 0.850 0.830 0.880 RG 164.00 587.80 m 164.00 619.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 169.00 608.10 Tm (Owner & Managers) Tj ET
+0.40 w 0.850 0.830 0.880 RG 259.00 587.80 m 259.00 619.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 608.10 Tm (8-module fixed-sidebar SaaS dashboard covering KPIs, Appointments,) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 596.70 Tm (Enquiries, Design Catalogue, Pricing, Artists, Payments & Reports.) Tj ET
+0.985 0.982 0.995 rg 54.00 556.00 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 556.00 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 576.30 Tm (Super Admin Mobile App) Tj ET
+0.40 w 0.850 0.830 0.880 RG 164.00 556.00 m 164.00 587.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 169.00 576.30 Tm (Owner, Staff &) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 169.00 564.90 Tm (Artists) Tj ET
+0.40 w 0.850 0.830 0.880 RG 259.00 556.00 m 259.00 587.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 576.30 Tm (Portable 4-tab Android companion \(Bookings, Enquiries, Payments,) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 264.00 564.90 Tm (Studio\) for quick confirmations, slot blocking & counter payments.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 542.00 Tm (2.2 System Architecture Diagram) Tj ET
+0.980 0.975 0.995 rg 54.00 326.00 487.00 200.00 re f
+0.80 w 0.800 0.780 0.880 RG 54.00 326.00 487.00 200.00 re S
+0.190 0.180 0.510 rg 66.50 478.00 108.00 34.00 re f
+0.75 w 0.190 0.180 0.510 RG 66.50 478.00 108.00 34.00 re S
+BT /F2 7.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 86.02 497.00 Tm (Customer Website) Tj ET
+BT /F1 6.8 Tf 0.880 0.880 0.980 rg 1 0 0 1 89.63 486.00 Tm (Multi-Page React UI) Tj ET
+1.00 w 0.450 0.400 0.750 RG 120.50 478.00 m 120.50 462.00 l S
+0.190 0.180 0.510 rg 184.50 478.00 108.00 34.00 re f
+0.75 w 0.190 0.180 0.510 RG 184.50 478.00 108.00 34.00 re S
+BT /F2 7.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 207.03 497.00 Tm (Customer Mobile) Tj ET
+BT /F1 6.8 Tf 0.880 0.880 0.980 rg 1 0 0 1 205.18 486.00 Tm (Android Viewport App) Tj ET
+1.00 w 0.450 0.400 0.750 RG 238.50 478.00 m 238.50 462.00 l S
+0.190 0.180 0.510 rg 302.50 478.00 108.00 34.00 re f
+0.75 w 0.190 0.180 0.510 RG 302.50 478.00 108.00 34.00 re S
+BT /F2 7.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 329.24 497.00 Tm (Admin Website) Tj ET
+BT /F1 6.8 Tf 0.880 0.880 0.980 rg 1 0 0 1 325.29 486.00 Tm (SaaS Studio Console) Tj ET
+1.00 w 0.450 0.400 0.750 RG 356.50 478.00 m 356.50 462.00 l S
+0.190 0.180 0.510 rg 420.50 478.00 108.00 34.00 re f
+0.75 w 0.190 0.180 0.510 RG 420.50 478.00 108.00 34.00 re S
+BT /F2 7.8 Tf 1.000 1.000 1.000 rg 1 0 0 1 450.24 497.00 Tm (Admin Mobile) Tj ET
+BT /F1 6.8 Tf 0.880 0.880 0.980 rg 1 0 0 1 449.82 486.00 Tm (Floor Staff App) Tj ET
+1.00 w 0.450 0.400 0.750 RG 474.50 478.00 m 474.50 462.00 l S
+0.930 0.910 0.980 rg 70.00 420.00 455.00 42.00 re f
+1.00 w 0.310 0.270 0.900 RG 70.00 420.00 455.00 42.00 re S
+BT /F2 8.6 Tf 0.190 0.180 0.510 rg 1 0 0 1 188.62 446.00 Tm (SHARED APPLICATION ENGINE & BUSINESS LOGIC) Tj ET
+BT /F1 7.3 Tf 0.220 0.200 0.300 rg 1 0 0 1 137.78 431.00 Tm (Phone Auth & OTP  |  Placement Engine  |  GST & Quote Calculator  |  Slot Guard  |  Theme Tokens) Tj ET
+1.00 w 0.450 0.400 0.750 RG 179.75 420.00 m 179.75 402.00 l S
+1.00 w 0.450 0.400 0.750 RG 415.25 420.00 m 415.25 402.00 l S
+1.000 1.000 1.000 rg 70.00 356.00 219.50 46.00 re f
+1.00 w 0.050 0.580 0.530 RG 70.00 356.00 219.50 46.00 re S
+BT /F2 8.3 Tf 0.040 0.440 0.400 rg 1 0 0 1 113.97 386.00 Tm (Interactive Demo Storage Layer) Tj ET
+BT /F1 7.3 Tf 0.250 0.250 0.280 rg 1 0 0 1 108.65 373.00 Tm (Browser localStorage \(inkstudio_demo_v5\)) Tj ET
+BT /F1 7.0 Tf 0.350 0.350 0.380 rg 1 0 0 1 117.66 363.00 Tm (+ Preloaded SVG & Studio Model Assets) Tj ET
+1.000 1.000 1.000 rg 305.50 356.00 219.50 46.00 re f
+1.00 w 0.750 0.090 0.360 RG 305.50 356.00 219.50 46.00 re S
+BT /F2 8.3 Tf 0.650 0.080 0.310 rg 1 0 0 1 360.35 386.00 Tm (Production Backend Target) Tj ET
+BT /F1 7.3 Tf 0.250 0.250 0.280 rg 1 0 0 1 350.28 373.00 Tm (Node.js + Express REST API + MongoDB) Tj ET
+BT /F1 7.0 Tf 0.350 0.350 0.380 rg 1 0 0 1 353.72 363.00 Tm (+ JWT Auth, Razorpay Webhooks & FCM) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 310.00 Tm (2.3 Technology Stack) Tj ET
+0.120 0.110 0.290 rg 54.00 272.60 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 272.60 487.00 21.40 re S
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 282.00 Tm (System Layer) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 174.00 282.00 Tm (Implemented Demo Technology) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 360.00 282.00 Tm (Recommended Production Stack) Tj ET
+1.000 1.000 1.000 rg 54.00 252.20 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 252.20 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 261.10 Tm (Customer & Admin Web) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 252.20 m 169.00 272.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 261.10 Tm (React 19 + TypeScript + Tailwind CSS v4) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 252.20 m 355.00 272.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 261.10 Tm (React.js + TypeScript \(Responsive SPA\)) Tj ET
+0.985 0.982 0.995 rg 54.00 231.80 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 231.80 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 240.70 Tm (Mobile Applications) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 231.80 m 169.00 252.20 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 240.70 Tm (React Android Frame UI \(Touch-Optimized\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 231.80 m 355.00 252.20 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 240.70 Tm (React Native + TypeScript \(Shared APIs\)) Tj ET
+1.000 1.000 1.000 rg 54.00 211.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 211.40 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 220.30 Tm (Build & Bundler) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 211.40 m 169.00 231.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 220.30 Tm (Vite 8 + ES Modules + Relative Asset Base) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 211.40 m 355.00 231.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 220.30 Tm (Vite Production Build + CDN / GitHub Pages) Tj ET
+0.985 0.982 0.995 rg 54.00 191.00 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 191.00 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 199.90 Tm (Backend & API) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 191.00 m 169.00 211.40 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 199.90 Tm (Unified React Context Business Engine) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 191.00 m 355.00 211.40 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 199.90 Tm (Node.js + Express.js REST API) Tj ET
+1.000 1.000 1.000 rg 54.00 170.60 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 170.60 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 179.50 Tm (Database Storage) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 170.60 m 169.00 191.00 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 179.50 Tm (Browser localStorage \(inkstudio_demo_v5\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 170.60 m 355.00 191.00 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 179.50 Tm (MongoDB \(11 Document Collections\)) Tj ET
+0.985 0.982 0.995 rg 54.00 150.20 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 150.20 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 159.10 Tm (Authentication) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 150.20 m 169.00 170.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 159.10 Tm (Phone + Password + 6-Digit Demo OTP Reset) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 150.20 m 355.00 170.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 159.10 Tm (JWT + Bcrypt/Argon2 + SMS OTP + RBAC) Tj ET
+1.000 1.000 1.000 rg 54.00 129.80 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 129.80 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 138.70 Tm (Payment Gateway) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 129.80 m 169.00 150.20 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 138.70 Tm (Simulated Razorpay Advance + Counter Modes) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 129.80 m 355.00 150.20 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 138.70 Tm (Razorpay Checkout + HMAC Webhooks) Tj ET
+0.985 0.982 0.995 rg 54.00 109.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 109.40 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 118.30 Tm (Notifications) Tj ET
+0.40 w 0.850 0.830 0.880 RG 169.00 109.40 m 169.00 129.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 174.00 118.30 Tm (In-App Synced Customer/Admin Alert Feed) Tj ET
+0.40 w 0.850 0.830 0.880 RG 355.00 109.40 m 355.00 129.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 360.00 118.30 Tm (Firebase Cloud Messaging \(FCM\)) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 7515 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 5 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 3) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (Customer Platforms) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (3.1 Customer Website \(Multi-Page Web Application\)) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 716.00 Tm (The Customer Website is structured as a multi-page web storefront inside an interactive desktop viewport) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 702.20 Tm (featuring a realistic browser URL bar \(https://inkstudio.in/...\) and sticky navigation header. Every page routes) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 688.40 Tm (cleanly without vertical clutter:) Tj ET
+0.310 0.270 0.900 rg 58.00 672.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 670.60 Tm (Home Page:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 124.06 670.60 Tm ( Displays the studio brand hero banner, value highlights, featured popular flash designs, a 3-step) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 657.00 Tm (booking guide, and direct navigation links into Placement Preview and Consultation.) Tj ET
+0.310 0.270 0.900 rg 58.00 642.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 640.40 Tm (Design Gallery Page:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 167.76 640.40 Tm ( Presents 24 curated tattoo designs across 5 categories \(Minimal, Floral, Geometric,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 626.80 Tm (Traditional, Realistic\). Supports category filter tabs, real-time keyword search, popularity/price sorting,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 613.20 Tm (and an interactive Design Detail Modal displaying artist bio, estimated session duration, ink palette, and) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 599.60 Tm (recommended placements.) Tj ET
+0.310 0.270 0.900 rg 58.00 585.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 583.00 Tm (Placement Preview & Customizer Page:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 251.93 583.00 Tm ( Pairs the interactive BodyPlacementPreview canvas with a live) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 569.40 Tm (Studio Customizer panel. Customers select primary designs, optionally combine companion designs \(Combo) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 555.80 Tm (Composer\), pick any of 8 body parts and 3 sizes, enter promo codes \(e.g., FIRSTINK10 or STUDIO300\), and) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 542.20 Tm (inspect an itemized GST estimate.) Tj ET
+0.310 0.270 0.900 rg 58.00 527.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 525.60 Tm (Book Session Page:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 159.59 525.60 Tm ( Captures artist selection, preferred date, live available/blocked time slots, optional) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 512.00 Tm (reference notes, dual payment selection cards \(Advance via Razorpay vs. Pay Full at Studio\), and a) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 498.40 Tm (mandatory 18+ hygiene & consent checkbox alongside a sticky Session Summary card.) Tj ET
+0.310 0.270 0.900 rg 58.00 484.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 481.80 Tm (Consultation Page:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 158.26 481.80 Tm ( Dedicated enquiry page for undecided clients to submit tattoo ideas, budget range,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 468.20 Tm (preferred body zone, and custom notes without forcing an immediate appointment slot.) Tj ET
+0.310 0.270 0.900 rg 58.00 453.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 451.60 Tm (My Account Page:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 152.66 451.60 Tm ( Includes Phone Sign-In, Sign-Up, and OTP Forgot Password tabs, plus a customer) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 438.00 Tm (dashboard showing personal appointments, payment receipts, remaining balances, and enquiry follow-up notes.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 417.40 Tm (3.2 Customer Mobile App \(Android Viewport Experience\)) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 401.40 Tm (Designed inside a full Android device frame with status bar, punch-hole camera detail, and a fixed 4-tab bottom) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 387.60 Tm (navigation bar optimized for one-handed use:) Tj ET
+0.310 0.270 0.900 rg 58.00 372.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 369.80 Tm (Explore Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 129.67 369.80 Tm ( Mobile search input, horizontal category chips, and a compact 3-column flash grid. Tapping any) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 356.20 Tm (artwork opens a mobile bottom sheet with pricing, estimated minutes, and a 'Preview on Body' shortcut.) Tj ET
+0.310 0.270 0.900 rg 58.00 341.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 339.60 Tm (Preview Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 132.14 339.60 Tm ( Touch-friendly anatomical placement previewer featuring Men/Women toggle, Color/Black &) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 326.00 Tm (Grey ink switcher, drag-to-position stencil, zoom slider, and a 'Book This Setup' CTA.) Tj ET
+0.310 0.270 0.900 rg 58.00 311.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 309.40 Tm (Bookings Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 134.80 309.40 Tm ( Unified mobile list of the user's upcoming/past appointments and consultation enquiries with) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 295.80 Tm (live status indicators and remaining balance amounts.) Tj ET
+0.310 0.270 0.900 rg 58.00 281.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 279.20 Tm (Alerts Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 124.54 279.20 Tm ( Displays unread studio notifications \(bookings, confirmations, payment receipts\), account) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 265.60 Tm (sign-in/switcher controls, and an embedded multi-color Theme Picker.) Tj ET
+0.310 0.270 0.900 rg 58.00 251.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 249.00 Tm (Quick Booking Bottom Sheet:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 206.33 249.00 Tm ( Mirrors the website's booking flow on mobile, including artist selector, date) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 235.40 Tm (input, slot pills \(crossing out blocked slots\), notes, and the two-option payment selector cards \(Advance via) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 221.80 Tm (Razorpay and Pay Full at Studio\).) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 8197 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 6 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 4) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (Administration Platforms) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (4.1 Super Admin Website \(SaaS Studio Operations Console\)) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 716.00 Tm (Protected by an Admin Phone Authentication portal, the Super Admin Website provides a fixed left-sidebar) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 702.20 Tm (console \(https://admin.inkstudio.in/...\) divided into eight specialized management modules:) Tj ET
+0.120 0.110 0.290 rg 54.00 663.00 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 663.00 487.00 21.40 re S
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 672.40 Tm (Admin Module) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 184.00 672.40 Tm (Operational Functions & Controls) Tj ET
+1.000 1.000 1.000 rg 54.00 619.80 487.00 43.20 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 619.80 487.00 43.20 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 651.50 Tm (1. Dashboard) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 619.80 m 179.00 663.00 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 651.50 Tm (Displays real-time KPI cards \(Total Bookings, Pending Confirmations, Open Enquiries, Total) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 640.10 Tm (Revenue, Outstanding Balances, Active Designs\), pending booking queue, artist workload) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 628.70 Tm (indicators, and global Theme Picker.) Tj ET
+0.985 0.982 0.995 rg 54.00 576.60 487.00 43.20 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 576.60 487.00 43.20 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 608.30 Tm (2. Appointments) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 576.60 m 179.00 619.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 608.30 Tm (Filter bookings by status, Confirm pending requests, Reschedule date/time slot via modal) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 596.90 Tm (\(checking artist conflicts\), mark sessions Completed, Cancel bookings, or Record Balance) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 585.50 Tm (payments.) Tj ET
+1.000 1.000 1.000 rg 54.00 544.80 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 544.80 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 565.10 Tm (3. Enquiries CRM) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 544.80 m 179.00 576.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 565.10 Tm (Filter leads across 7 stages, update follow-up notes, assign artists, change enquiry status,) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 553.70 Tm (and convert qualified leads directly into confirmed or pending appointments.) Tj ET
+0.985 0.982 0.995 rg 54.00 513.00 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 513.00 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 533.30 Tm (4. Design Catalogue) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 513.00 m 179.00 544.80 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 533.30 Tm (Browse catalogue by category tabs, create new tattoo designs, edit base) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 521.90 Tm (prices/duration/descriptions/placements, and toggle active visibility.) Tj ET
+1.000 1.000 1.000 rg 54.00 481.20 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 481.20 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 501.50 Tm (5. Pricing & Offers) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 481.20 m 179.00 513.00 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 501.50 Tm (Configure Small/Medium/Large surcharges, per-placement surcharges, GST tax) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 490.10 Tm (name/rate/active toggle, advance percentage, and create/toggle discount codes.) Tj ET
+0.985 0.982 0.995 rg 54.00 449.40 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 449.40 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 469.70 Tm (6. Artist Management) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 449.40 m 179.00 481.20 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 469.70 Tm (Add or update artist profiles, specialties, working hours, active flags, and block/unblock) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 458.30 Tm (specific time slots on any date.) Tj ET
+1.000 1.000 1.000 rg 54.00 417.60 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 417.60 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 437.90 Tm (7. Payments Ledger) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 417.60 m 179.00 449.40 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 437.90 Tm (Audit complete financial history with payment IDs, gateway references, payment methods) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 426.50 Tm (\(Razorpay, Cash, Card/POS, UPI\), types \(Advance/Balance/Full\), and statuses.) Tj ET
+0.985 0.982 0.995 rg 54.00 385.80 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 385.80 487.00 31.80 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 406.10 Tm (8. Reports) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 385.80 m 179.00 417.60 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 406.10 Tm (Analyze total collections by payment method, outstanding studio receivables across active) Tj ET
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 394.70 Tm (appointments, and per-artist booking/revenue breakdowns.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 371.80 Tm (4.2 Super Admin Mobile App \(Floor Staff & Artist Companion\)) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 355.80 Tm (Built inside an Android phone frame for rapid on-the-floor execution by studio owners, receptionists, and tattoo) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 342.00 Tm (artists:) Tj ET
+0.310 0.270 0.900 rg 58.00 326.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 324.20 Tm (Bookings Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 134.80 324.20 Tm ( Filter by All/Pending/Confirmed/Completed; tap Confirm, Complete, or Collect Balance directly) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 310.60 Tm (from appointment cards without returning to the front desk PC.) Tj ET
+0.310 0.270 0.900 rg 58.00 296.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 294.00 Tm (Enquiries Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 137.74 294.00 Tm ( Inspect incoming client tattoo ideas, update status \(e.g., Contacted, Interested\), and trigger) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 280.40 Tm (one-tap conversion into an appointment.) Tj ET
+0.310 0.270 0.900 rg 58.00 266.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 263.80 Tm (Payments Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 139.45 263.80 Tm ( View recent studio transactions and launch a bottom-sheet Payment Recorder supporting) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 250.20 Tm (Cash, UPI, Card/POS, and Razorpay with automatic transaction reference generation.) Tj ET
+0.310 0.270 0.900 rg 58.00 235.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 233.60 Tm (Studio Tab:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 124.54 233.60 Tm ( Select any artist and date to tap-toggle blocked/available time slots immediately, switch themes,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 220.00 Tm (or sign out of the Admin session.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 5169 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 7 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 5) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (Key Technical Implementations) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (5.1 Phone-Number Authentication & 6-Digit OTP Password Reset) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 716.00 Tm (Instead of unverified guest sessions, both Customer and Admin portals implement phone-number authentication) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 702.20 Tm (via a shared PhoneAuthPanel component:) Tj ET
+0.310 0.270 0.900 rg 58.00 686.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 684.40 Tm (Phone Normalization:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 168.80 684.40 Tm ( Extracts numeric digits and normalizes 10-digit mobile numbers so inputs like '+91 98401) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 670.80 Tm (44210' and '9840144210' resolve consistently.) Tj ET
+0.310 0.270 0.900 rg 58.00 656.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 654.20 Tm (Account Registration:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 173.65 654.20 Tm ( Validates full name, 10-digit unique mobile number, minimum 4-character password,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 640.60 Tm (optional email, and city/branch before persisting the new user and dispatching a welcome alert.) Tj ET
+0.310 0.270 0.900 rg 58.00 626.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 624.00 Tm (Demo SMS OTP Reset:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 177.26 624.00 Tm ( In Forgot Password mode, entering a registered mobile number generates a 6-digit) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 610.40 Tm (OTP banner \(simulating an SMS gateway in demo mode\), validates the entered OTP, and updates the stored) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 596.80 Tm (password.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 576.20 Tm (5.2 Body Placement Preview & Flicker-Free Image Engine) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 560.20 Tm (The BodyPlacementPreview module combines 6 studio model photographs \(Men & Women across Front, Back, and) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 546.40 Tm (Leg angles\) with 24 scalable vector SVG tattoo artworks:) Tj ET
+0.310 0.270 0.900 rg 58.00 530.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 528.60 Tm (Zone Coordinate Mapping:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 189.32 528.60 Tm ( Each of the 8 placements \(Chest, Shoulder, Upper Arm, Forearm, Wrist, Back, Leg,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 515.00 Tm (Ankle\) maps to calibrated X/Y skin coordinates, default zoom depth \(1.45x to 2.25x\), and base stencil pixel) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 501.40 Tm (dimensions.) Tj ET
+0.310 0.270 0.900 rg 58.00 487.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 484.80 Tm (Zero-Flash Image Loading Logic:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 221.34 484.80 Tm ( To prevent partial progressive scanning or broken image icons on slow) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 471.20 Tm (connections or GitHub Pages deployments, all 6 model photos are preloaded silently in the background via) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 457.60 Tm (off-DOM Image objects. Inside the preview stage, the <img> element stays hidden \(opacity-0 invisible\) behind) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 444.00 Tm (a calm neutral studio shimmer until onLoad and img.decode\(\) confirm naturalWidth > 0. Multi-tier relative) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 430.40 Tm (path fallbacks and an anatomical SVG silhouette fallback guarantee zero broken visuals.) Tj ET
+0.310 0.270 0.900 rg 58.00 416.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 413.80 Tm (Interactive Stencil Manipulation:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 223.24 413.80 Tm ( Customers can drag the tattoo stencil directly across skin using Pointer) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 400.20 Tm (Events, adjust zoom \(1.0x-2.6x\), scale \(70%-140%\), rotate \(-45 to +45 degrees\), toggle Color vs. Black & Grey) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 386.60 Tm (ink, or compose 2-3 designs in Layered, Vertical, or Horizontal layouts.) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 18 0 R >>
+endobj
+20 0 obj
+<< /Length 10949 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 8 of 11) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 768.00 Tm (5.3 Dynamic Pricing, Discount & GST Calculation Workflow) Tj ET
+0.970 0.960 0.990 rg 54.00 634.50 487.00 117.50 re f
+0.80 w 0.820 0.800 0.890 RG 54.00 634.50 487.00 117.50 re S
+0.190 0.180 0.510 rg 54.00 734.00 487.00 18.00 re f
+BT /F2 8.5 Tf 1.000 1.000 1.000 rg 1 0 0 1 62.00 739.50 Tm (QUOTE CALCULATION ALGORITHM) Tj ET
+BT /F3 8.2 Tf 0.120 0.120 0.180 rg 1 0 0 1 64.00 721.00 Tm (comboCharge        = sum\( round\(companionDesign.basePrice * 0.50\) \)) Tj ET
+BT /F3 8.2 Tf 0.120 0.120 0.180 rg 1 0 0 1 64.00 708.50 Tm (subtotal           = basePrice + comboCharge + sizeCharge + placementCharge) Tj ET
+BT /F3 8.2 Tf 0.120 0.120 0.180 rg 1 0 0 1 64.00 696.00 Tm (discountAmount     = percentRule ? round\(subtotal * value / 100\) : min\(subtotal, value\)) Tj ET
+BT /F3 8.2 Tf 0.120 0.120 0.180 rg 1 0 0 1 64.00 683.50 Tm (taxableAmount      = max\(0, subtotal - discountAmount\)) Tj ET
+BT /F3 8.2 Tf 0.120 0.120 0.180 rg 1 0 0 1 64.00 671.00 Tm (taxAmount          = taxActive ? round\(taxableAmount * taxRatePercent / 100\) : 0) Tj ET
+BT /F3 8.2 Tf 0.120 0.120 0.180 rg 1 0 0 1 64.00 658.50 Tm (totalQuote         = taxableAmount + taxAmount) Tj ET
+BT /F3 8.2 Tf 0.120 0.120 0.180 rg 1 0 0 1 64.00 646.00 Tm (recommendedAdvance = max\(500, round\(totalQuote * advancePercent / 100\)\)) Tj ET
+0.120 0.110 0.290 rg 54.00 603.10 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 603.10 487.00 21.40 re S
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 612.50 Tm (Quote Component) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 204.00 612.50 Tm (Sample Configuration) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 426.00 612.50 Tm (Calculated Amount) Tj ET
+1.000 1.000 1.000 rg 54.00 582.70 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 582.70 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 591.60 Tm (Base Design Price) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 582.70 m 199.00 603.10 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 591.60 Tm (Crescent Wave \(Minimal Category\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 582.70 m 421.00 603.10 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 591.60 Tm (Rs. 2,000) Tj ET
+0.985 0.982 0.995 rg 54.00 562.30 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 562.30 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 571.20 Tm (Size Charge) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 562.30 m 199.00 582.70 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 571.20 Tm (Medium \(4.5 x 4.5 inches\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 562.30 m 421.00 582.70 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 571.20 Tm (Rs. 500) Tj ET
+1.000 1.000 1.000 rg 54.00 541.90 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 541.90 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 550.80 Tm (Placement Charge) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 541.90 m 199.00 562.30 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 550.80 Tm (Forearm \(Standard Zone\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 541.90 m 421.00 562.30 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 550.80 Tm (Rs. 0) Tj ET
+0.985 0.982 0.995 rg 54.00 521.50 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 521.50 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 530.40 Tm (Subtotal) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 521.50 m 199.00 541.90 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 530.40 Tm (Sum of base + combo + size + placement) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 521.50 m 421.00 541.90 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 530.40 Tm (Rs. 2,500) Tj ET
+1.000 1.000 1.000 rg 54.00 501.10 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 501.10 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 510.00 Tm (Discount) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 501.10 m 199.00 521.50 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 510.00 Tm (None applied \(Optional: FIRSTINK10 = 10% off\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 501.10 m 421.00 521.50 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 510.00 Tm (Rs. 0) Tj ET
+0.985 0.982 0.995 rg 54.00 480.70 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 480.70 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 489.60 Tm (Taxable Amount) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 480.70 m 199.00 501.10 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 489.60 Tm (Subtotal minus Discount) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 480.70 m 421.00 501.10 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 489.60 Tm (Rs. 2,500) Tj ET
+1.000 1.000 1.000 rg 54.00 460.30 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 460.30 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 469.20 Tm (GST \(18%\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 460.30 m 199.00 480.70 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 469.20 Tm (18% of Rs. 2,500) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 460.30 m 421.00 480.70 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 469.20 Tm (Rs. 450) Tj ET
+0.985 0.982 0.995 rg 54.00 439.90 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 439.90 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 448.80 Tm (Final Total Estimate) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 439.90 m 199.00 460.30 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 448.80 Tm (Taxable Amount + GST) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 439.90 m 421.00 460.30 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 448.80 Tm (Rs. 2,950) Tj ET
+1.000 1.000 1.000 rg 54.00 419.50 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 419.50 487.00 20.40 re S
+BT /F2 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 428.40 Tm (Recommended Advance \(25%\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 199.00 419.50 m 199.00 439.90 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 204.00 428.40 Tm (Payable online via Razorpay \(min Rs. 500\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 421.00 419.50 m 421.00 439.90 l S
+BT /F1 8.3 Tf 0.120 0.120 0.150 rg 1 0 0 1 426.00 428.40 Tm (Rs. 738) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 405.50 Tm (5.4 Multi-Color Theme Engine & Cross-Platform Sync) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 389.50 Tm (Six curated multi-color palettes \(Aurora Multi, Sunset Coral, Emerald Peacock, Cobalt Prism, Neon Orchid, and) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 375.70 Tm (Classic Crimson\) dynamically update CSS custom properties on document.documentElement, re-theming) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 361.90 Tm (navigation bars, hero gradients, SaaS sidebars, mobile headers, and primary action buttons identically across all) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 348.10 Tm (4 platforms.) Tj ET
+0.120 0.110 0.290 rg 54.00 308.90 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 308.90 487.00 21.40 re S
+BT /F2 8.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 318.30 Tm (Theme Name) Tj ET
+BT /F2 8.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 184.00 318.30 Tm (Palette Accent Trio) Tj ET
+BT /F2 8.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 329.00 318.30 Tm (Applied Visual Scope) Tj ET
+1.000 1.000 1.000 rg 54.00 288.50 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 288.50 487.00 20.40 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 297.40 Tm (Aurora Multi \(Default\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 288.50 m 179.00 308.90 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 297.40 Tm (Indigo / Magenta / Teal) Tj ET
+0.40 w 0.850 0.830 0.880 RG 324.00 288.50 m 324.00 308.90 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 329.00 297.40 Tm (Hero surfaces, SaaS sidebar, gradients, CTAs & canvas) Tj ET
+0.985 0.982 0.995 rg 54.00 268.10 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 268.10 487.00 20.40 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 277.00 Tm (Sunset Coral) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 268.10 m 179.00 288.50 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 277.00 Tm (Coral / Saffron / Berry) Tj ET
+0.40 w 0.850 0.830 0.880 RG 324.00 268.10 m 324.00 288.50 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 329.00 277.00 Tm (Warm studio gradient headers & crimson accents) Tj ET
+1.000 1.000 1.000 rg 54.00 247.70 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 247.70 487.00 20.40 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 256.60 Tm (Emerald Peacock) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 247.70 m 179.00 268.10 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 256.60 Tm (Emerald / Cyan / Royal) Tj ET
+0.40 w 0.850 0.830 0.880 RG 324.00 247.70 m 324.00 268.10 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 329.00 256.60 Tm (Teal-emerald sidebars, badges & high-contrast CTAs) Tj ET
+0.985 0.982 0.995 rg 54.00 227.30 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 227.30 487.00 20.40 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 236.20 Tm (Cobalt Prism) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 227.30 m 179.00 247.70 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 236.20 Tm (Cobalt / Cyan / Violet) Tj ET
+0.40 w 0.850 0.830 0.880 RG 324.00 227.30 m 324.00 247.70 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 329.00 236.20 Tm (Deep slate-blue admin console & cyan action bars) Tj ET
+1.000 1.000 1.000 rg 54.00 206.90 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 206.90 487.00 20.40 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 215.80 Tm (Neon Orchid) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 206.90 m 179.00 227.30 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 215.80 Tm (Orchid / Pink / Gold) Tj ET
+0.40 w 0.850 0.830 0.880 RG 324.00 206.90 m 324.00 227.30 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 329.00 215.80 Tm (Vibrant magenta-violet hero & orchid UI accents) Tj ET
+0.985 0.982 0.995 rg 54.00 186.50 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 186.50 487.00 20.40 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 195.40 Tm (Classic Crimson) Tj ET
+0.40 w 0.850 0.830 0.880 RG 179.00 186.50 m 179.00 206.90 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 184.00 195.40 Tm (Obsidian / Crimson / Ivory) Tj ET
+0.40 w 0.850 0.830 0.880 RG 324.00 186.50 m 324.00 206.90 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 329.00 195.40 Tm (Minimalist monochrome dark ink & crimson highlights) Tj ET
+endstream
+endobj
+21 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 20 0 R >>
+endobj
+22 0 obj
+<< /Length 10596 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.68 30.0 Tm (Page 9 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 6) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (Database Design & Status Lifecycles) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (6.1 Core Data Collections \(11 Entities\)) Tj ET
+0.120 0.110 0.290 rg 54.00 694.60 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 694.60 487.00 21.40 re S
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 704.00 Tm (Collection) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 144.00 704.00 Tm (Primary Fields) Tj ET
+BT /F2 8.0 Tf 1.000 1.000 1.000 rg 1 0 0 1 386.00 704.00 Tm (Purpose) Tj ET
+1.000 1.000 1.000 rg 54.00 674.20 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 674.20 487.00 20.40 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 683.10 Tm (users) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 674.20 m 139.00 694.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 683.10 Tm (id, name, email, phone, password, role, city, createdAt) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 674.20 m 381.00 694.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 683.10 Tm (Customer profiles & credentials) Tj ET
+0.985 0.982 0.995 rg 54.00 653.80 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 653.80 487.00 20.40 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 662.70 Tm (adminUsers) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 653.80 m 139.00 674.20 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 662.70 Tm (id, name, email, phone, password, role, city, createdAt) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 653.80 m 381.00 674.20 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 662.70 Tm (Studio owner & manager accounts) Tj ET
+1.000 1.000 1.000 rg 54.00 633.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 633.40 487.00 20.40 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 642.30 Tm (categories) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 633.40 m 139.00 653.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 642.30 Tm (id, name, description, active) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 633.40 m 381.00 653.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 642.30 Tm (5 tattoo design style categories) Tj ET
+0.985 0.982 0.995 rg 54.00 601.60 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 601.60 487.00 31.80 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 621.90 Tm (tattooDesigns) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 601.60 m 139.00 633.40 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 621.90 Tm (id, title, category, artistId, artworkKey, basePrice,) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 610.50 Tm (estimatedMinutes, recommendedPlacements, active) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 601.60 m 381.00 633.40 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 621.90 Tm (24 flash designs with pricing & metadata) Tj ET
+1.000 1.000 1.000 rg 54.00 569.80 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 569.80 487.00 31.80 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 590.10 Tm (artists) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 569.80 m 139.00 601.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 590.10 Tm (id, name, roleTitle, specialties, workingHours, defaultSlots,) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 578.70 Tm (blockedSlotsByDate, active) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 569.80 m 381.00 601.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 590.10 Tm (Artist schedules & date-blocked slots) Tj ET
+0.985 0.982 0.995 rg 54.00 538.00 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 538.00 487.00 31.80 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 558.30 Tm (pricing) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 538.00 m 139.00 569.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 558.30 Tm (sizeCharges, placementCharges, taxName, taxRatePercent,) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 546.90 Tm (taxActive, advancePercent) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 538.00 m 381.00 569.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 558.30 Tm (Global studio pricing & GST settings) Tj ET
+1.000 1.000 1.000 rg 54.00 517.60 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 517.60 487.00 20.40 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 526.50 Tm (discounts) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 517.60 m 139.00 538.00 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 526.50 Tm (id, code, label, type, value, validUntil, active) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 517.60 m 381.00 538.00 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 526.50 Tm (Promo codes \(percent or flat\)) Tj ET
+0.985 0.982 0.995 rg 54.00 485.80 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 485.80 487.00 31.80 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 506.10 Tm (appointments) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 485.80 m 139.00 517.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 506.10 Tm (id, customerId, designId, combinedDesignIds, artistId, placement,) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 494.70 Tm (size, date, slot, quote, advancePaid, totalPaid, status) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 485.80 m 381.00 517.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 506.10 Tm (Bookings, quotes & payment totals) Tj ET
+1.000 1.000 1.000 rg 54.00 442.60 487.00 43.20 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 442.60 487.00 43.20 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 474.30 Tm (enquiries) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 442.60 m 139.00 485.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 474.30 Tm (id, customerId, name, phone, tattooIdea, budgetRange,) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 462.90 Tm (followUpNote, assignedArtistId, status,) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 451.50 Tm (convertedAppointmentId) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 442.60 m 381.00 485.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 474.30 Tm (Consultation leads & conversion links) Tj ET
+0.985 0.982 0.995 rg 54.00 410.80 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 410.80 487.00 31.80 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 431.10 Tm (payments) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 410.80 m 139.00 442.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 431.10 Tm (id, appointmentId, customerId, amount, method, gatewayRef,) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 419.70 Tm (type, status, paidAt) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 410.80 m 381.00 442.60 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 431.10 Tm (Razorpay, Cash, Card/POS & UPI receipts) Tj ET
+1.000 1.000 1.000 rg 54.00 390.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 390.40 487.00 20.40 re S
+BT /F2 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 399.30 Tm (notifications) Tj ET
+0.40 w 0.850 0.830 0.880 RG 139.00 390.40 m 139.00 410.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 144.00 399.30 Tm (id, userId, title, body, read, createdAt) Tj ET
+0.40 w 0.850 0.830 0.880 RG 381.00 390.40 m 381.00 410.80 l S
+BT /F1 8.0 Tf 0.120 0.120 0.150 rg 1 0 0 1 386.00 399.30 Tm (Synced booking & payment alerts) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 376.40 Tm (6.2 Appointment & Enquiry Status Lifecycles) Tj ET
+0.120 0.110 0.290 rg 54.00 339.00 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 339.00 487.00 21.40 re S
+BT /F2 8.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 348.40 Tm (Entity) Tj ET
+BT /F2 8.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 139.00 348.40 Tm (Valid Statuses) Tj ET
+BT /F2 8.2 Tf 1.000 1.000 1.000 rg 1 0 0 1 339.00 348.40 Tm (Operational Meaning) Tj ET
+1.000 1.000 1.000 rg 54.00 307.20 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 307.20 487.00 31.80 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 327.50 Tm (Appointments) Tj ET
+0.40 w 0.850 0.830 0.880 RG 134.00 307.20 m 134.00 339.00 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 139.00 327.50 Tm (Pending confirmation -> Confirmed -> Rescheduled) Tj ET
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 139.00 316.10 Tm (-> Completed / Cancelled) Tj ET
+0.40 w 0.850 0.830 0.880 RG 334.00 307.20 m 334.00 339.00 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 339.00 327.50 Tm (Tracks booking approval, date changes, session) Tj ET
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 339.00 316.10 Tm (completion, and cancellation.) Tj ET
+0.985 0.982 0.995 rg 54.00 275.40 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 275.40 487.00 31.80 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 295.70 Tm (Enquiries) Tj ET
+0.40 w 0.850 0.830 0.880 RG 134.00 275.40 m 134.00 307.20 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 139.00 295.70 Tm (New -> Contact Pending -> Contacted ->) Tj ET
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 139.00 284.30 Tm (Discussion -> Interested -> Converted / Closed) Tj ET
+0.40 w 0.850 0.830 0.880 RG 334.00 275.40 m 334.00 307.20 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 339.00 295.70 Tm (Guides undecided prospects from initial message) Tj ET
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 339.00 284.30 Tm (through conversion into a booked slot.) Tj ET
+1.000 1.000 1.000 rg 54.00 243.60 487.00 31.80 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 243.60 487.00 31.80 re S
+BT /F2 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 263.90 Tm (Payments) Tj ET
+0.40 w 0.850 0.830 0.880 RG 134.00 243.60 m 134.00 275.40 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 139.00 263.90 Tm (Verified / Pending / Refunded \(Methods: Razorpay,) Tj ET
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 139.00 252.50 Tm (Cash, Card/POS, UPI\)) Tj ET
+0.40 w 0.850 0.830 0.880 RG 334.00 243.60 m 334.00 275.40 l S
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 339.00 263.90 Tm (Audits online advance deposits alongside in-studio) Tj ET
+BT /F1 8.2 Tf 0.120 0.120 0.150 rg 1 0 0 1 339.00 252.50 Tm (counter balance settlements.) Tj ET
+endstream
+endobj
+23 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 22 0 R >>
+endobj
+24 0 obj
+<< /Length 4586 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 498.44 30.0 Tm (Page 10 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 7) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (Security, Privacy & Deployment Architecture) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (7.1 Security, Privacy & Operational Controls) Tj ET
+0.310 0.270 0.900 rg 58.00 718.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 716.00 Tm (Role-Based Data Filtering:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 196.54 716.00 Tm ( Customer Website and Customer Mobile App restrict booking, enquiry, payment,) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 702.40 Tm (and alert lists strictly to the currently authenticated customerId.) Tj ET
+0.310 0.270 0.900 rg 58.00 688.00 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 685.80 Tm (Consent & Age Policy Enforcement:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 233.78 685.80 Tm ( Booking submission stays disabled until the customer affirms 18+ age) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 672.20 Tm (eligibility and studio hygiene consent.) Tj ET
+0.310 0.270 0.900 rg 58.00 657.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 655.60 Tm (Explicit Local Photo Privacy:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 206.42 655.60 Tm ( Personal body photographs uploaded into Placement Preview require explicit) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 642.00 Tm (consent and are held strictly in browser memory without server transmission.) Tj ET
+0.310 0.270 0.900 rg 58.00 627.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 625.40 Tm (Double-Booking Conflict Guard:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 218.20 625.40 Tm ( Both artist-blocked time slots and active \(non-cancelled\) customer) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 611.80 Tm (appointments disable conflicting slots automatically during booking and rescheduling.) Tj ET
+0.310 0.270 0.900 rg 58.00 597.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 595.20 Tm (Production Security Checklist:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 214.59 595.20 Tm ( Before accepting live transactions, production deployment requires HTTPS) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 581.60 Tm (enforcement, salted password hashing, server-side JWT verification, Razorpay HMAC webhook validation, and) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 568.00 Tm (regular database backups.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 547.40 Tm (7.2 Build & GitHub Pages Deployment Configuration) Tj ET
+0.310 0.270 0.900 rg 58.00 533.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 531.40 Tm (Relative Public Base Path:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 193.22 531.40 Tm ( Configured via base: './' in Vite so scripts, stylesheets, and bundled JPEG/SVG) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 517.80 Tm (assets load accurately on root domains as well as GitHub Pages repository subpaths.) Tj ET
+0.310 0.270 0.900 rg 58.00 503.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 501.20 Tm (Asset Resilience & .nojekyll:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 199.39 501.20 Tm ( Bundled model photographs are copied cleanly into dist/ with a .nojekyll marker) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 487.60 Tm (file so GitHub Pages serves static assets without Jekyll interference.) Tj ET
+0.310 0.270 0.900 rg 58.00 473.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 471.00 Tm (Static Quality Gates:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 172.89 471.00 Tm ( Validated via TypeScript strict checking \(tsc --noEmit\) and production bundling \(vite) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 457.40 Tm (build\) yielding clean zero-error outputs.) Tj ET
+endstream
+endobj
+25 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 24 0 R >>
+endobj
+26 0 obj
+<< /Length 10464 >>
+stream
+0.45 w 0.83 0.81 0.87 RG 54.0 804.0 m 541.0 804.0 l S
+BT /F2 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 810.0 Tm (INKSTUDIO  |  FINAL YEAR PROJECT DOCUMENTATION) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 378.60 810.0 Tm (Tattoo Studio Management & Booking System) Tj ET
+0.45 w 0.83 0.81 0.87 RG 54.0 42.0 m 541.0 42.0 l S
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 54.0 30.0 Tm (Department of Computer Science & Engineering  |  Academic Year 2026) Tj ET
+BT /F1 8.0 Tf 0.42 0.40 0.45 rg 1 0 0 1 500.20 30.0 Tm (Page 11 of 11) Tj ET
+0.310 0.270 0.900 rg 54.00 764.00 4.00 22.00 re f
+BT /F2 8.5 Tf 0.600 0.110 0.110 rg 1 0 0 1 66.00 776.00 Tm (CHAPTER 8) Tj ET
+BT /F2 15.0 Tf 0.070 0.070 0.090 rg 1 0 0 1 66.00 762.00 Tm (System Testing, Future Scope & Conclusion) Tj ET
+1.00 w 0.840 0.820 0.880 RG 54.00 752.00 m 541.00 752.00 l S
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 732.00 Tm (8.1 System Testing & Acceptance Verification Matrix) Tj ET
+0.120 0.110 0.290 rg 54.00 694.60 487.00 21.40 re f
+0.60 w 0.120 0.110 0.290 RG 54.00 694.60 487.00 21.40 re S
+BT /F2 8.1 Tf 1.000 1.000 1.000 rg 1 0 0 1 59.00 704.00 Tm (ID) Tj ET
+BT /F2 8.1 Tf 1.000 1.000 1.000 rg 1 0 0 1 104.00 704.00 Tm (Module Tested) Tj ET
+BT /F2 8.1 Tf 1.000 1.000 1.000 rg 1 0 0 1 199.00 704.00 Tm (Test Scenario & Verification Criteria) Tj ET
+BT /F2 8.1 Tf 1.000 1.000 1.000 rg 1 0 0 1 496.00 704.00 Tm (Result) Tj ET
+1.000 1.000 1.000 rg 54.00 674.20 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 674.20 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 683.10 Tm (TC-01) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 674.20 m 99.00 694.60 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 683.10 Tm (Phone Auth) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 674.20 m 194.00 694.60 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 683.10 Tm (Register new customer with 10-digit phone; reject duplicate numbers) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 674.20 m 491.00 694.60 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 683.10 Tm (PASS) Tj ET
+0.985 0.982 0.995 rg 54.00 653.80 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 653.80 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 662.70 Tm (TC-02) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 653.80 m 99.00 674.20 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 662.70 Tm (OTP Recovery) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 653.80 m 194.00 674.20 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 662.70 Tm (Generate 6-digit OTP via Forgot Password and log in with new password) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 653.80 m 491.00 674.20 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 662.70 Tm (PASS) Tj ET
+1.000 1.000 1.000 rg 54.00 633.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 633.40 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 642.30 Tm (TC-03) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 633.40 m 99.00 653.80 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 642.30 Tm (Design Gallery) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 633.40 m 194.00 653.80 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 642.30 Tm (Filter 24 designs by category & keyword search across Web and Mobile) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 633.40 m 491.00 653.80 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 642.30 Tm (PASS) Tj ET
+0.985 0.982 0.995 rg 54.00 613.00 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 613.00 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 621.90 Tm (TC-04) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 613.00 m 99.00 633.40 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 621.90 Tm (Image Preload) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 613.00 m 194.00 633.40 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 621.90 Tm (Verify model photos remain hidden while loading and fade in after decode) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 613.00 m 491.00 633.40 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 621.90 Tm (PASS) Tj ET
+1.000 1.000 1.000 rg 54.00 592.60 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 592.60 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 601.50 Tm (TC-05) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 592.60 m 99.00 613.00 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 601.50 Tm (Placement Preview) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 592.60 m 194.00 613.00 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 601.50 Tm (Switch Men/Women, zoom, drag stencil, rotate, and toggle Color vs. B&W) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 592.60 m 491.00 613.00 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 601.50 Tm (PASS) Tj ET
+0.985 0.982 0.995 rg 54.00 572.20 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 572.20 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 581.10 Tm (TC-06) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 572.20 m 99.00 592.60 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 581.10 Tm (Combo & Tax Quote) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 572.20 m 194.00 592.60 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 581.10 Tm (Combine 2 tattoos, apply FIRSTINK10 promo, verify 18% GST & advance math) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 572.20 m 491.00 592.60 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 581.10 Tm (PASS) Tj ET
+1.000 1.000 1.000 rg 54.00 551.80 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 551.80 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 560.70 Tm (TC-07) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 551.80 m 99.00 572.20 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 560.70 Tm (Booking Flow) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 551.80 m 194.00 572.20 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 560.70 Tm (Book slot via Advance via Razorpay or Pay Full at Studio on Web & Mobile) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 551.80 m 491.00 572.20 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 560.70 Tm (PASS) Tj ET
+0.985 0.982 0.995 rg 54.00 531.40 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 531.40 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 540.30 Tm (TC-08) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 531.40 m 99.00 551.80 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 540.30 Tm (Enquiry CRM) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 531.40 m 194.00 551.80 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 540.30 Tm (Submit enquiry as customer and convert to appointment from Admin Console) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 531.40 m 491.00 551.80 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 540.30 Tm (PASS) Tj ET
+1.000 1.000 1.000 rg 54.00 511.00 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 511.00 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 519.90 Tm (TC-09) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 511.00 m 99.00 531.40 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 519.90 Tm (Balance Payment) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 511.00 m 194.00 531.40 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 519.90 Tm (Record studio Cash/UPI/Card balance and confirm remaining balance updates) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 511.00 m 491.00 531.40 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 519.90 Tm (PASS) Tj ET
+0.985 0.982 0.995 rg 54.00 490.60 487.00 20.40 re f
+0.50 w 0.820 0.800 0.850 RG 54.00 490.60 487.00 20.40 re S
+BT /F2 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 59.00 499.50 Tm (TC-10) Tj ET
+0.40 w 0.850 0.830 0.880 RG 99.00 490.60 m 99.00 511.00 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 104.00 499.50 Tm (Multi-Theme Sync) Tj ET
+0.40 w 0.850 0.830 0.880 RG 194.00 490.60 m 194.00 511.00 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 199.00 499.50 Tm (Switch among 6 multi-color themes and verify live sync across 4 platforms) Tj ET
+0.40 w 0.850 0.830 0.880 RG 491.00 490.60 m 491.00 511.00 l S
+BT /F1 8.1 Tf 0.120 0.120 0.150 rg 1 0 0 1 496.00 499.50 Tm (PASS) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 476.60 Tm (8.2 Future Enhancements) Tj ET
+0.310 0.270 0.900 rg 58.00 462.80 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 460.60 Tm (Live Backend & Real-Time Sync:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 217.54 460.60 Tm ( Connect to a Node.js + Express + MongoDB / Firestore API with WebSocket) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 447.00 Tm (push updates.) Tj ET
+0.310 0.270 0.900 rg 58.00 432.60 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 430.40 Tm (Live Payment & SMS Gateways:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 217.73 430.40 Tm ( Enable live Razorpay Orders API verification and WhatsApp/SMS OTP) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 416.80 Tm (appointment reminders.) Tj ET
+0.310 0.270 0.900 rg 58.00 402.40 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 400.20 Tm (Camera AR Placement:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 176.12 400.20 Tm ( Integrate live mobile camera skin tracking for real-time augmented reality tattoo) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 386.60 Tm (previews.) Tj ET
+0.310 0.270 0.900 rg 58.00 372.20 3.80 3.80 re f
+BT /F2 9.5 Tf 0.080 0.080 0.120 rg 1 0 0 1 68.00 370.00 Tm (Digital Consent & GST Invoices:) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 218.11 370.00 Tm ( Generate downloadable signed consent forms and GSTIN-compliant PDF tax) Tj ET
+BT /F1 9.5 Tf 0.180 0.170 0.180 rg 1 0 0 1 68.00 356.40 Tm (invoices.) Tj ET
+BT /F2 11.8 Tf 0.140 0.140 0.300 rg 1 0 0 1 54.00 335.80 Tm (8.3 Conclusion) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 319.80 Tm (InkStudio delivers a complete, production-oriented multi-platform Tattoo Studio Management and Booking) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 306.00 Tm (System. By unifying customer inspiration, interactive body placement previews, transparent GST-aware) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 292.20 Tm (quoting, consultation enquiry conversion, and studio counter payment reconciliation across Customer Website,) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 278.40 Tm (Customer Mobile App, Super Admin Website, and Super Admin Mobile App, the system solves real operational) Tj ET
+BT /F1 9.6 Tf 0.180 0.170 0.180 rg 1 0 0 1 54.00 264.60 Tm (challenges faced by modern tattoo studios.) Tj ET
+endstream
+endobj
+27 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 26 0 R >>
+endobj
+xref
+0 28
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000191 00000 n 
+0000000288 00000 n 
+0000000390 00000 n 
+0000000485 00000 n 
+0000003756 00000 n 
+0000003902 00000 n 
+0000011655 00000 n 
+0000011801 00000 n 
+0000018756 00000 n 
+0000018904 00000 n 
+0000030758 00000 n 
+0000030906 00000 n 
+0000038473 00000 n 
+0000038621 00000 n 
+0000046870 00000 n 
+0000047018 00000 n 
+0000052239 00000 n 
+0000052387 00000 n 
+0000063389 00000 n 
+0000063537 00000 n 
+0000074186 00000 n 
+0000074334 00000 n 
+0000078972 00000 n 
+0000079120 00000 n 
+0000089637 00000 n 
+trailer
+<< /Size 28 /Root 1 0 R >>
+startxref
+89785
+%%EOF
